@@ -35,7 +35,7 @@ Build menghasilkan direktori `out/`. `npm start` menyajikan hasil build di http:
 
 Edit informasi cafe dan kategori menu di `src/lib/cafe.ts`. Konten utama di `src/app/page.tsx`, tampilan di `src/app/globals.css`. Catatan riset, sumber, dan hal yang perlu dikonfirmasi ada di `docs/research.md`; aset dicatat di `docs/assets.md`.
 
-Motion diatur di `src/components/site-motion.tsx`; font Instrument Serif regular/italic dan IBM Plex Sans dimuat lokal melalui `next/font/local`. Dasar palet dan tipografi dicatat di `docs/visual-research.md`. Loader berdurasi sekitar 2,2 detik dan muncul pada setiap pemuatan halaman, termasuk reload pada posisi scroll atau URL anchor. Navigasi anchor dalam halaman tidak memutar ulang loader. Loader dapat dilewati dengan klik/keyboard, dinonaktifkan oleh reduced motion, serta mempunyai CSS fallback 3 detik bila JavaScript gagal. Konten utama tetap dirender server.
+Motion diatur di `src/components/site-motion.tsx`; font Instrument Serif regular/italic dan IBM Plex Sans dimuat lokal melalui `next/font/local`. Dasar palet dan tipografi dicatat di `docs/visual-research.md`. Loader berdurasi sekitar 2,3 detik, memakai crossfade menuju hero dengan gerak pendek, dan muncul pada setiap pemuatan halaman, termasuk reload pada posisi scroll atau URL anchor. Navigasi anchor dalam halaman tidak memutar ulang loader. Loader dapat dilewati dengan klik/keyboard, dinonaktifkan oleh reduced motion, serta mempunyai CSS fallback 3 detik bila JavaScript gagal. Konten utama tetap dirender server.
 
 ## Catatan untuk peluncuran klien
 

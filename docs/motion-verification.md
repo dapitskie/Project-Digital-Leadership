@@ -1,5 +1,13 @@
 # Verifikasi visual dan motion — 27 Oktober 2026
 
+Penyempurnaan transisi menuju halaman:
+
+- Overlay memakai fade opacity 1→0 selama 0,65 detik; transform overlay tetap none, tanpa pergeseran vertikal.
+- Ilustrasi dan teks loader memudar lebih dulu. Hero muncul bersamaan dengan jarak judul 20 px dan foto 12 px, tanpa rotasi atau clip-path reveal.
+- Sampling browser pada halaman awal: heading opacity 0/y=20 saat overlay penuh; pada pertengahan crossfade heading opacity sekitar 0,75/y=5 saat overlay opacity sekitar 0,69; saat overlay selesai heading sudah hampir di posisi akhir.
+- Reload dari #menu juga memakai crossfade. Tombol Escape mempercepat ke bagian fade dan tidak langsung menyembunyikan overlay.
+- Build produksi berhasil; console browser tanpa warning/error.
+
 Perbaikan pemutaran loader pada reload:
 
 - Menghapus flag sessionStorage dan batas anchor/scroll untuk loader. Loader sekarang diputar setiap pemuatan dokumen dengan preferensi motion normal.

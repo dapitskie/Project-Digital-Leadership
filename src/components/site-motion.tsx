@@ -22,7 +22,7 @@ export function SiteMotion() {
         return;
       }
       const intro = gsap.timeline({ defaults: { ease: "power3.out" } });
-      gsap.set(overlay, { display: "grid", visibility: "visible" });
+      gsap.set(overlay, { display: "grid", autoAlpha: 1 });
       intro.from(".loader-cup", { y: 10, opacity: 0, duration: 0.45 }, 0)
           .from(".loader-mahjong", { x: 35, y: -14, rotation: 14, opacity: 0, stagger: 0.12, duration: 0.6, ease: "back.out(1.3)" }, 0.15)
           .fromTo(".loader-coffee", { y: 48 }, { y: 0, duration: 0.85, ease: "power1.inOut" }, 0.15)
@@ -30,14 +30,15 @@ export function SiteMotion() {
           .to(".loader-pour", { opacity: 0, duration: 0.2 }, 0.8)
           .fromTo(".loader-steam", { y: 9, opacity: 0, strokeDashoffset: 1 }, { y: -5, opacity: 0.6, strokeDashoffset: 0, duration: 0.65, stagger: 0.1 }, 0.75)
           .from(".loader-title", { y: 8, opacity: 0, duration: 0.45 }, 0.3)
-          .to(overlay, { yPercent: -100, duration: 0.6, ease: "power3.inOut", onComplete: hideLoader }, 1.6);
+          .to(".loader-content", { opacity: 0, y: -6, duration: 0.35, ease: "power2.inOut" }, 1.55)
+          .to(overlay, { autoAlpha: 0, duration: 0.65, ease: "power2.inOut", onComplete: hideLoader }, 1.65);
 
       if (window.scrollY < 20 && !location.hash) {
-        const start = 1.85;
-        intro.from(".hero-line > span", { yPercent: 110, rotation: 3, stagger: 0.1, duration: 0.85 }, start)
-          .from(".hero-description, .hero-actions, .hero-footnote", { y: 18, opacity: 0, stagger: 0.1, duration: 0.6 }, start + 0.25)
-          .from(".hero-photo", { clipPath: "inset(10% 0 0 0)", opacity: 0.3, duration: 1 }, start)
-          .from(".club-stamp", { scale: 0.7, opacity: 0, duration: 0.8 }, start + 0.35);
+        const start = 1.65;
+        intro.from(".hero-line > span", { y: 20, opacity: 0, stagger: 0.08, duration: 0.95 }, start)
+          .from(".hero-description, .hero-actions, .hero-footnote", { y: 10, opacity: 0, stagger: 0.08, duration: 0.75 }, start + 0.2)
+          .from(".hero-photo", { y: 12, opacity: 0.5, duration: 1 }, start)
+          .from(".club-stamp", { scale: 0.95, opacity: 0, duration: 0.8 }, start + 0.25);
       }
 
       gsap.utils.toArray<HTMLElement>(".story-heading, .story-content, .section-heading, .menu-panel, .mahjong-copy, .gallery-item, .visit-copy, .visit-detail, .faq-section > div, .footer-top").forEach((element) => {
@@ -50,7 +51,7 @@ export function SiteMotion() {
         scrollTrigger: { trigger: ".ribbon", start: "top bottom", end: "bottom top", scrub: 0.8 } });
       gsap.from(".mahjong-art > g", { y: 65, rotation: (i) => [12, -12, 5][i], stagger: 0.12, ease: "none",
         scrollTrigger: { trigger: ".mahjong-visual", start: "top 90%", end: "center 45%", scrub: 0.7 } });
-      const dismiss = () => { hideLoader(); intro.progress(1); };
+      const dismiss = () => { if (intro.time() < 1.65) intro.play(1.65); };
       window.addEventListener("keydown", dismiss, { once: true });
       window.addEventListener("pointerdown", dismiss, { once: true });
       return () => {
