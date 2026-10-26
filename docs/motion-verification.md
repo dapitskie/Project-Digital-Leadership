@@ -1,5 +1,14 @@
 # Verifikasi visual dan motion — 27 Oktober 2026
 
+Perbaikan pemutaran loader pada reload:
+
+- Menghapus flag sessionStorage dan batas anchor/scroll untuk loader. Loader sekarang diputar setiap pemuatan dokumen dengan preferensi motion normal.
+- Build produksi dan dua HTTP tests lulus.
+- Reload berulang pada tab yang sama menampilkan loader kembali; coffee fill dimulai pada y=48, lalu mencapai y=0 dan overlay akhirnya display none.
+- Memilih anchor Menu dalam halaman tidak memutar loader; reload pada URL #menu menampilkan loader kembali.
+- Console browser tanpa warning/error. Screenshot tahapan animasi tersimpan lokal di `artifacts/loader-reload.png`.
+- Reduced motion tetap melewati loader; belum diuji pada Safari/perangkat fisik.
+
 Pembaruan loader kopi–mahjong dan tipografi elegan:
 
 - Production build dan dua HTTP tests kembali lulus.

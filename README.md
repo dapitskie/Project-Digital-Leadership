@@ -30,12 +30,12 @@ Build menghasilkan direktori `out/`. `npm start` menyajikan hasil build di http:
 - Galeri dengan foto yang bisa diperbesar.
 - FAQ, Google Maps, Instagram, dan kontak resmi dari bio Instagram.
 - Layout ponsel/tablet/desktop serta pengaturan reduced motion.
-- GSAP + ScrollTrigger: loader cangkir kopi terisi, uap naik, dan tiga keping mahjong tersusun sekali per sesi tab; intro hero, reveal section, ribbon mengikuti scroll, dan animasi keping mahjong. Parallax foto hanya untuk desktop; tidak ada scroll hijacking.
+- GSAP + ScrollTrigger: loader cangkir kopi terisi, uap naik, dan tiga keping mahjong tersusun pada setiap pemuatan ulang halaman; intro hero, reveal section, ribbon mengikuti scroll, dan animasi keping mahjong. Parallax foto hanya untuk desktop; tidak ada scroll hijacking.
 - Metadata judul, deskripsi, Open Graph, bahasa Indonesia, dan favicon.
 
 Edit informasi cafe dan kategori menu di `src/lib/cafe.ts`. Konten utama di `src/app/page.tsx`, tampilan di `src/app/globals.css`. Catatan riset, sumber, dan hal yang perlu dikonfirmasi ada di `docs/research.md`; aset dicatat di `docs/assets.md`.
 
-Motion diatur di `src/components/site-motion.tsx`; font Instrument Serif regular/italic dan IBM Plex Sans dimuat lokal melalui `next/font/local`. Dasar palet dan tipografi dicatat di `docs/visual-research.md`. Loader berdurasi sekitar 2,2 detik, dapat dilewati dengan klik/keyboard, tidak muncul untuk anchor langsung, dinonaktifkan oleh reduced motion, serta mempunyai CSS fallback 3 detik bila JavaScript gagal. Konten utama tetap dirender server.
+Motion diatur di `src/components/site-motion.tsx`; font Instrument Serif regular/italic dan IBM Plex Sans dimuat lokal melalui `next/font/local`. Dasar palet dan tipografi dicatat di `docs/visual-research.md`. Loader berdurasi sekitar 2,2 detik dan muncul pada setiap pemuatan halaman, termasuk reload pada posisi scroll atau URL anchor. Navigasi anchor dalam halaman tidak memutar ulang loader. Loader dapat dilewati dengan klik/keyboard, dinonaktifkan oleh reduced motion, serta mempunyai CSS fallback 3 detik bila JavaScript gagal. Konten utama tetap dirender server.
 
 ## Catatan untuk peluncuran klien
 

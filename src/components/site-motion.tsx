@@ -13,8 +13,6 @@ export function SiteMotion() {
     const overlay = loader.current;
     if (!overlay) return;
     let active = true;
-    let seen = false;
-    try { seen = sessionStorage.getItem("118-coffee-and-tiles") === "seen"; } catch {}
     const media = gsap.matchMedia();
     const hideLoader = () => { overlay.style.display = "none"; };
 
@@ -23,25 +21,19 @@ export function SiteMotion() {
         hideLoader();
         return;
       }
-      const showIntro = !seen && !location.hash && window.scrollY < 20;
       const intro = gsap.timeline({ defaults: { ease: "power3.out" } });
-      if (showIntro) {
-        gsap.set(overlay, { display: "grid", visibility: "visible" });
-        intro.from(".loader-cup", { y: 10, opacity: 0, duration: 0.45 }, 0)
+      gsap.set(overlay, { display: "grid", visibility: "visible" });
+      intro.from(".loader-cup", { y: 10, opacity: 0, duration: 0.45 }, 0)
           .from(".loader-mahjong", { x: 35, y: -14, rotation: 14, opacity: 0, stagger: 0.12, duration: 0.6, ease: "back.out(1.3)" }, 0.15)
           .fromTo(".loader-coffee", { y: 48 }, { y: 0, duration: 0.85, ease: "power1.inOut" }, 0.15)
           .fromTo(".loader-pour", { strokeDashoffset: 1, opacity: 0 }, { strokeDashoffset: 0, opacity: 0.8, duration: 0.35 }, 0.12)
           .to(".loader-pour", { opacity: 0, duration: 0.2 }, 0.8)
           .fromTo(".loader-steam", { y: 9, opacity: 0, strokeDashoffset: 1 }, { y: -5, opacity: 0.6, strokeDashoffset: 0, duration: 0.65, stagger: 0.1 }, 0.75)
           .from(".loader-title", { y: 8, opacity: 0, duration: 0.45 }, 0.3)
-          .to(overlay, { yPercent: -100, duration: 0.6, ease: "power3.inOut", onComplete: () => {
-            hideLoader();
-            try { sessionStorage.setItem("118-coffee-and-tiles", "seen"); } catch {}
-          } }, 1.6);
-      } else hideLoader();
+          .to(overlay, { yPercent: -100, duration: 0.6, ease: "power3.inOut", onComplete: hideLoader }, 1.6);
 
       if (window.scrollY < 20 && !location.hash) {
-        const start = showIntro ? 1.85 : 0;
+        const start = 1.85;
         intro.from(".hero-line > span", { yPercent: 110, rotation: 3, stagger: 0.1, duration: 0.85 }, start)
           .from(".hero-description, .hero-actions, .hero-footnote", { y: 18, opacity: 0, stagger: 0.1, duration: 0.6 }, start + 0.25)
           .from(".hero-photo", { clipPath: "inset(10% 0 0 0)", opacity: 0.3, duration: 1 }, start)
