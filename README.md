@@ -30,9 +30,12 @@ Build menghasilkan direktori `out/`. `npm start` menyajikan hasil build di http:
 - Galeri dengan foto yang bisa diperbesar.
 - FAQ, Google Maps, Instagram, dan kontak resmi dari bio Instagram.
 - Layout ponsel/tablet/desktop serta pengaturan reduced motion.
+- GSAP + ScrollTrigger: loader keping 118 sekali per sesi tab, intro hero, reveal section, ribbon mengikuti scroll, dan animasi keping mahjong. Parallax foto hanya untuk desktop; tidak ada scroll hijacking.
 - Metadata judul, deskripsi, Open Graph, bahasa Indonesia, dan favicon.
 
 Edit informasi cafe dan kategori menu di `src/lib/cafe.ts`. Konten utama di `src/app/page.tsx`, tampilan di `src/app/globals.css`. Catatan riset, sumber, dan hal yang perlu dikonfirmasi ada di `docs/research.md`; aset dicatat di `docs/assets.md`.
+
+Motion diatur di `src/components/site-motion.tsx`; font Barlow Semi Condensed dan IBM Plex Sans dimuat lokal melalui `next/font/local`. Dasar palet dan tipografi dicatat di `docs/visual-research.md`. Loader dapat dilewati dengan klik/keyboard, tidak muncul untuk anchor langsung, dinonaktifkan oleh reduced motion, serta mempunyai CSS fallback 3 detik bila JavaScript gagal. Konten utama tetap dirender server.
 
 ## Catatan untuk peluncuran klien
 

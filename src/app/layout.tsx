@@ -2,36 +2,16 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 
-const dmSans = localFont({
-  src: [
-    {
-      path: "../../public/fonts/dm-sans-regular.ttf",
-      weight: "400",
-      style: "normal",
-    },
-    {
-      path: "../../public/fonts/dm-sans-medium.ttf",
-      weight: "500",
-      style: "normal",
-    },
-  ],
+const plexSans = localFont({
+  src: "../../public/fonts/ibm-plex-sans.ttf",
+  weight: "100 700",
   variable: "--font-sans",
   display: "swap",
 });
-const cormorant = localFont({
-  src: [
-    {
-      path: "../../public/fonts/cormorant-regular.ttf",
-      weight: "400",
-      style: "normal",
-    },
-    {
-      path: "../../public/fonts/cormorant-italic.ttf",
-      weight: "400",
-      style: "italic",
-    },
-  ],
-  variable: "--font-serif",
+const barlow = localFont({
+  src: "../../public/fonts/barlow-semi-condensed-semibold.ttf",
+  weight: "600",
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -65,7 +45,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#772f3b",
+  themeColor: "#7a2e3a",
   width: "device-width",
   initialScale: 1,
 };
@@ -74,7 +54,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="id" className={`${dmSans.variable} ${cormorant.variable}`}>
+    <html lang="id" className={`${plexSans.variable} ${barlow.variable}`}>
       <body>{children}</body>
     </html>
   );

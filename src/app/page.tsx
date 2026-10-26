@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SiteMotion } from "@/components/site-motion";
 import { Navigation } from "@/components/navigation";
 import { CoffeeMenu } from "@/components/menu";
 import { Gallery } from "@/components/gallery";
@@ -10,6 +11,7 @@ const external = { target: "_blank", rel: "noopener noreferrer" };
 export default function Home() {
   return (
     <>
+      <SiteMotion />
       <a className="skip-link" href="#main">
         Langsung ke konten
       </a>
@@ -34,14 +36,9 @@ export default function Home() {
               A LITTLE ESCAPE IN SIWALANKERTO
             </p>
             <h1 id="hero-title">
-              Good coffee.
-              <br />
-              Better
-              <br />
-              <em>company.</em>
-              <span className="hero-spark" aria-hidden="true">
-                ✷
-              </span>
+              <span className="hero-line"><span>Good coffee.</span></span>{" "}
+              <span className="hero-line"><span>Better</span></span>{" "}
+              <span className="hero-line"><span>company.</span></span>
             </h1>
             <p className="hero-description">
               Secangkir kopi. Cerita yang mengalir.
