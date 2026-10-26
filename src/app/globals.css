@@ -6,7 +6,7 @@
   --ink: #242321;
   --muted: #665f57;
   --line: #dcd3c5;
-  --display: var(--font-display), Arial, sans-serif;
+  --display: var(--font-display), Georgia, serif;
   --sans: var(--font-sans), Arial, sans-serif;
 }
 * {
@@ -78,7 +78,7 @@ figure {
 h1,
 h2,
 h3 {
-  font-weight: 600;
+  font-weight: 400;
 }
 h1,
 h2 {
@@ -92,7 +92,7 @@ h2 {
 }
 em {
   font-weight: inherit;
-  font-style: normal;
+  font-style: italic;
 }
 .container {
   width: calc(100% - 112px);
@@ -2173,55 +2173,51 @@ dialog::backdrop {
   min-height: 0;
 }
 
-/* Type follows the cafe's bold menu lettering; motion keeps the layout intact. */
+/* Regular serif and sentence case keep the expressive type quiet. */
 .hero h1 {
-  font-size: clamp(78px, 7.8vw, 116px);
-  font-weight: 600;
-  letter-spacing: -0.035em;
+  font-size: clamp(88px, 8.2vw, 120px);
+  font-weight: 400;
+  letter-spacing: -0.025em;
   line-height: 0.98;
-  text-transform: uppercase;
+  text-transform: none;
 }
-.hero-line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+.hero-line { display: block; overflow: hidden; padding: 0.04em 0.08em 0.12em 0; margin-block: -0.04em -0.12em; }
 .hero-line > span { display: block; transform-origin: left bottom; }
 .hero-copy { min-width: 0; }
 h2 { letter-spacing: -0.025em; }
-.wordmark-number, .footer-logo { font-weight: 600; letter-spacing: -0.055em; }
+.wordmark-number, .footer-logo { font-weight: 400; letter-spacing: -0.055em; }
 .hero-note, .story-doodle > span, .mahjong-handwritten,
-.menu-image figcaption, .footer-top > p { font-style: normal; font-weight: 600; }
+.menu-image figcaption, .footer-top > p { font-style: normal; font-weight: 400; }
 .hero-note { font-family: var(--sans); font-size: 13px; line-height: 1.35; transform: none; right: 10px; bottom: -43px; }
 .hero-note span + span { margin-left: 0; }
 .hero-note svg, .story-doodle { display: none; }
 .hero-photo { border-radius: 4px; }
-.story-lead { font-weight: 600; }
+.story-lead { font-weight: 400; }
 .story-content > p:not(.story-lead), .mahjong-copy > p:not(.eyebrow) { font-size: 14px; }
 .menu-item p { font-size: 12px; }
-.gallery-caption { font-style: normal; font-weight: 600; }
+.gallery-caption { font-style: normal; font-weight: 400; }
 .button, .menu-tabs button { min-height: 44px; }
 .site-loader {
   position: fixed; inset: 0; z-index: 100;
   display: grid; place-items: center;
-  background: var(--wine); color: var(--cream);
+  background: var(--cream); color: var(--wine);
   pointer-events: none;
   /* A failed hydration must never leave the page covered. */
   animation: loader-safety 0s 3s forwards;
 }
-.loader-content { text-align: center; width: min(300px, 75vw); }
-.loader-caption { display: block; font-size: 9px; letter-spacing: 0.16em; }
-.loader-tiles { display: flex; justify-content: center; gap: 10px; margin: 30px 0; }
-.loader-tile {
-  display: grid; place-items: center; width: 69px; height: 90px;
-  border-radius: 5px; background: var(--cream); color: var(--wine);
-  box-shadow: 0 5px 0 #b4a99a; font: 600 68px/1 var(--display);
-}
-.loader-line { height: 1px; background: #ffffff30; margin: 0 auto 22px; }
-.loader-line span { display: block; height: 100%; background: var(--cream); transform-origin: left; }
+.loader-content { text-align: center; width: min(360px, 86vw); }
+.loader-caption { display: block; font-size: 9px; font-weight: 500; letter-spacing: 0.16em; }
+.loader-scene { display: block; width: 100%; height: auto; margin: 27px auto 20px; overflow: visible; }
+.loader-pour, .loader-steam { opacity: 0; stroke-dashoffset: 1; }
+.loader-title { font: 400 clamp(27px, 6vw, 33px)/1.2 var(--display); letter-spacing: -0.015em; }
+.loader-tagline { font-size: 7px; margin-top: 17px; color: var(--muted); }
 @keyframes loader-safety { to { visibility: hidden; } }
 @media (max-width: 1100px) and (min-width: 701px) {
-  .hero h1 { font-size: clamp(65px, 7.7vw, 86px); }
+  .hero h1 { font-size: clamp(65px, 8vw, 88px); }
 }
 @media (max-width: 700px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
-  .hero h1 { font-size: clamp(46px, 15.4vw, 108px); line-height: 0.98; }
+  .hero h1 { font-size: clamp(60px, 18.7vw, 116px); line-height: 0.98; }
   .hero-photo { border-radius: 4px; }
   .hero-note { font-size: 11px; right: 0; bottom: -40px; }
   .hero-actions { flex-wrap: wrap; }

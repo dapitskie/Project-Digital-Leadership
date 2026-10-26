@@ -38,7 +38,7 @@ export default function Home() {
             <h1 id="hero-title">
               <span className="hero-line"><span>Good coffee.</span></span>{" "}
               <span className="hero-line"><span>Better</span></span>{" "}
-              <span className="hero-line"><span>company.</span></span>
+              <span className="hero-line"><span><em>company.</em></span></span>
             </h1>
             <p className="hero-description">
               Secangkir kopi. Cerita yang mengalir.

@@ -8,9 +8,11 @@ const plexSans = localFont({
   variable: "--font-sans",
   display: "swap",
 });
-const barlow = localFont({
-  src: "../../public/fonts/barlow-semi-condensed-semibold.ttf",
-  weight: "600",
+const instrumentSerif = localFont({
+  src: [
+    { path: "../../public/fonts/instrument-serif.woff2", weight: "400", style: "normal" },
+    { path: "../../public/fonts/instrument-serif-italic.woff2", weight: "400", style: "italic" },
+  ],
   variable: "--font-display",
   display: "swap",
 });
@@ -54,7 +56,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="id" className={`${plexSans.variable} ${barlow.variable}`}>
+    <html lang="id" className={`${plexSans.variable} ${instrumentSerif.variable}`}>
       <body>{children}</body>
     </html>
   );

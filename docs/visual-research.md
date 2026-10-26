@@ -25,7 +25,9 @@ Perhitungan sRGB untuk teks pada latar Porcelain: Burgundy 8,52:1; Ink 14,52:1; 
 
 ## Tipografi yang disarankan
 
-**Barlow Semi Condensed 600 untuk heading dan angka 118; IBM Plex Sans 400/500 untuk body, navigasi, dan menu.** Barlow memberi proporsi lebih rapat dan karakter signage, sementara Plex menjaga paragraf terbaca. Gunakan sentence case, line-height heading sekitar 0,98–1,05, tracking rapat secukupnya, dan hindari italic dekoratif. Pilihan ini adalah rekomendasi kreatif, bukan font resmi cafe.
+**Keputusan terbaru setelah umpan balik pengguna:** Instrument Serif 400 regular/italic menggantikan Barlow karena pengguna meminta arah yang lebih elegan. Heading menggunakan sentence case dan bobot regular; italic dipakai untuk penekanan singkat. IBM Plex Sans tetap digunakan pada teks isi. File Instrument Serif dan [lisensi SIL OFL resminya](https://github.com/Instrument/instrument-serif) sudah tersedia lokal. Ini penyesuaian kreatif berdasarkan preferensi pengguna, bukan perubahan hasil riset identitas resmi.
+
+Alternatif awal riset adalah **Barlow Semi Condensed 600 untuk heading dan angka 118; IBM Plex Sans 400/500 untuk body, navigasi, dan menu.** Barlow memberi proporsi lebih rapat dan karakter signage, sementara Plex menjaga paragraf terbaca. Alternatif ini telah diganti berdasarkan preferensi pengguna di atas.
 
 - [Repo resmi Barlow oleh Jeremy Tribby](https://github.com/jpt/barlow) mendeskripsikan keluarga grotesk dengan bentuk sedikit membulat, tiga lebar, serta variasi berat. [Distribusi Google Fonts Barlow Semi Condensed](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed) menyediakan file Semibold. [Lisensi resmi Barlow](https://github.com/jpt/barlow/blob/main/OFL.txt): SIL OFL 1.1.
 - [Repo resmi IBM Plex](https://github.com/IBM/plex) menyediakan Sans dan menyatakan dukungan penggunaan pada UI. [Lisensi resmi IBM Plex](https://github.com/IBM/plex/blob/master/LICENSE.txt): SIL OFL 1.1.

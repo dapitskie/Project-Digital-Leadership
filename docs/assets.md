@@ -12,4 +12,6 @@ Foto yang dipakai adalah foto listing One Eighteenth Coffee di [FoodMo](https://
 
 Ilustrasi keping mahjong dan ikon ditulis sebagai SVG di source. Logo tipografis merupakan usulan desain, bukan reproduksi logo resmi.
 
-Font aktif adalah [Barlow Semi Condensed](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed) 600 untuk heading dan [IBM Plex Sans](https://github.com/google/fonts/tree/main/ofl/ibmplexsans) variable untuk teks. Diunduh dari repositori Google Fonts pada 27 Oktober 2026 dan disimpan lokal di `public/fonts/`. Lisensi SIL OFL disertakan sebagai `OFL-Barlow.txt` dan `OFL-IBMPlexSans.txt`. File font versi desain sebelumnya tetap tersimpan tetapi tidak dimuat oleh halaman.
+Font aktif adalah [Instrument Serif](https://github.com/Instrument/instrument-serif) 400 regular/italic untuk heading dan [IBM Plex Sans](https://github.com/google/fonts/tree/main/ofl/ibmplexsans) variable untuk teks. File tersimpan lokal di `public/fonts/`; lisensi SIL OFL disertakan sebagai `OFL-InstrumentSerif.txt` dan `OFL-IBMPlexSans.txt`. File font versi desain sebelumnya tetap tersimpan tetapi tidak dimuat oleh halaman.
+
+Loader kopi dan mahjong digambar langsung sebagai SVG di `site-motion.tsx`, termasuk cangkir, permukaan kopi, uap, dan tiga keping. Tidak menggunakan animasi atau ilustrasi pihak ketiga.
