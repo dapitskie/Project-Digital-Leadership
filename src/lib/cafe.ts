@@ -8,88 +8,82 @@ export const cafe = {
   hours: "Senin–Sabtu · 10.00–22.00 WIB",
 };
 
+export const heroPhotos = {
+  main: {
+    image: "/baru2.jpeg",
+    alt: "Barista 118th Coffee menyiapkan espresso di balik bar kayu",
+  },
+  detail: {
+    image: "/baru1.jpeg",
+    alt: "Grinder kopi bertempel stiker dan karung biji kopi di bar 118th Coffee",
+  },
+} as const;
+
 export const menuCategories = [
   {
     id: "coffee",
     label: "Coffee",
-    image: "/images/space-04.webp",
-    alt: "Kopi latte di meja One Eighteenth Coffee",
-    caption: "A little cup of happiness.",
-    items: [
-      {
-        name: "White",
-        detail: "Cappuccino, latte, atau piccolo. Teman untuk pelan-pelan.",
-      },
-      {
-        name: "Black",
-        detail: "Americano atau espresso. Buat yang suka rasa kopi apa adanya.",
-      },
-      {
-        name: "Umami Café Latte",
-        detail: "Pilihan flavored latte untuk mencoba sesuatu yang berbeda.",
-      },
-      {
-        name: "Brown Sugar Latte",
-        detail: "Kopi, susu, dan manisnya gula aren dalam satu gelas.",
-      },
-    ],
+    image: "/aset10.jpeg",
+    alt: "Barista menuang latte art di 118th Coffee",
+    caption: "Kopi untuk memulai.",
+    items: ["Espresso based", "Flavoured coffee", "Manual brew"],
   },
   {
-    id: "non-coffee",
-    label: "Non-coffee",
-    image: "/images/space-06.webp",
-    alt: "Pilihan minuman dan makanan di One Eighteenth Coffee",
-    caption: "Not a coffee person? You're home, too.",
-    items: [
-      {
-        name: "Matcha",
-        detail: "Pilihan untuk kamu yang punya ritual hijau sendiri.",
-      },
-      {
-        name: "Earl Grey Latte",
-        detail: "Teh dan susu untuk jeda yang lebih lembut.",
-      },
-      { name: "Chocolate", detail: "Cokelat untuk menghangatkan obrolan." },
-      {
-        name: "Ice Shaken Tea",
-        detail: "Pilihan teh dingin untuk menyegarkan harimu.",
-      },
-    ],
+    id: "matcha",
+    label: "Matcha",
+    image: "/aset4.jpeg",
+    alt: "Es matcha dengan es krim di atas meja kayu",
+    caption: "Jeda yang lebih hijau.",
+    items: ["Matcha latte", "Dirty matcha", "Matcha float"],
   },
   {
     id: "food",
-    label: "Something to eat",
-    image: "/images/space-03.webp",
-    alt: "Sajian nasi, ayam, dan telur dari One Eighteenth Coffee",
-    caption: "Good conversations need good food.",
-    items: [
-      {
-        name: "Nasi Salted Egg",
-        detail: "Pilihan nasi untuk mengisi tenaga sebelum lanjut cerita.",
-      },
-      {
-        name: "Aglio Olio",
-        detail: "Pasta untuk menemani waktu santai di 118th.",
-      },
-      { name: "Waffle", detail: "Sesuatu yang manis untuk menutup hari." },
-    ],
+    label: "Toast & bites",
+    image: "/aset6.jpeg",
+    alt: "French toast dengan saus di 118th Coffee",
+    caption: "Biar betah lebih lama.",
+    items: ["Toast & sweet treats", "Rice bowl", "Pasta & snacks"],
   },
 ] as const;
 
+export const spaceFeatures = [
+  {
+    icon: "coffee",
+    title: "Nyaman untuk nugas",
+    body: "Meja kayu lega dan suasana tenang untuk waktu fokus.",
+  },
+  {
+    icon: "music",
+    title: "Datang sendiri, tetap santai",
+    body: "Sudut yang tenang untuk kopi, laptop, atau jeda di tengah hari.",
+  },
+  {
+    icon: "pin",
+    title: "Dekat kampus Petra",
+    body: "Ada di Siwalankerto, gampang dijadikan titik temu di Surabaya Selatan.",
+  },
+] as const;
+
+export const mahjongRoom = {
+  poster: {
+    image: "/baru.jpeg",
+    alt: "Poster Mahjong playroom 118 coffee club berwarna hijau dengan keping mahjong",
+  },
+  table: {
+    image: "/baru8.jpeg",
+    alt: "Barisan keping mahjong di atas meja hijau lantai dua 118th Coffee",
+  },
+} as const;
+
 export const gallery = [
-  {
-    image: "/images/space-05.webp",
-    alt: "Interior One Eighteenth Coffee dengan meja kayu dan dinding bata putih",
-    label: "Your little corner",
-  },
-  {
-    image: "/images/space-04.webp",
-    alt: "Secangkir latte dengan latte art di One Eighteenth Coffee",
-    label: "Made for slow sips",
-  },
-  {
-    image: "/images/space-06.webp",
-    alt: "Minuman dan sajian nasi di meja One Eighteenth Coffee",
-    label: "Better when shared",
-  },
+  { image: "/baru4.jpeg", alt: "Keping mahjong berhamburan di atas meja hijau", label: "Meja hijau, satu putaran lagi" },
+  { image: "/images/cc0/latte.webp", alt: "Segelas latte hangat dengan latte art", label: "Seduhan hari ini" },
+  { image: "/baru3.jpeg", alt: "Tangan pemain menyusun keping mahjong di meja", label: "Keping mahjong, teh, dan obrolan panjang" },
+  { image: "/images/space-06.webp", alt: "Minuman dan makanan disajikan di meja 118th Coffee", label: "Satu meja, banyak cerita" },
+  { image: "/baru5.jpeg", alt: "Meja mahjong lantai dua dengan deretan keping biru", label: "Lantai dua, dekat jendela" },
 ];
+
+export const visitEntrance = {
+  image: "/baru7.jpeg",
+  alt: "Etalase depan 118th Coffee dengan poster Mahjong playroom saat malam",
+};
